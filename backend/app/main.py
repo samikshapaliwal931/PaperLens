@@ -1,5 +1,6 @@
 from fastapi import FastAPI
-from app.routes import upload
+from app.routes import upload, papers
+
 
 app = FastAPI(
     title="PaperLens",
@@ -7,7 +8,16 @@ app = FastAPI(
     version="1.0.0"
 )
 
-app.include_router(upload.router, tags=["PDF Upload"])
+
+app.include_router(
+    upload.router,
+    tags=["PDF Upload"]
+)
+
+app.include_router(
+    papers.router,
+    tags=["Research Papers"]
+)
 
 
 @app.get("/")
