@@ -6,6 +6,12 @@ PaperLens helps users explore research papers through natural-language questions
 
 The application runs locally without requiring paid LLM APIs.
 
+## Dashboard Preview
+
+![PaperLens Dashboard](docs/dashboard.png)
+
+*Interactive PDF reader with AI-generated answers and clickable page-level citations.*
+
 ## Features
 
 - PDF upload, validation and document storage
