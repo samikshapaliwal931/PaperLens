@@ -45,3 +45,7 @@ backend/chroma_db/
 *.bak
 ask.backup-*
 .DS_Store
+
+# Local backup files
+*.backup
+*.backup[0-9]*
