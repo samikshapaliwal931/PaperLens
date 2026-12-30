@@ -34,3 +34,14 @@ dist/
 
 # Logs
 *.log
+.env
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+backend/uploads/
+backend/chroma_db/
+*.bak
+ask.backup-*
+.DS_Store

@@ -1,5 +1,9 @@
+from dotenv import load_dotenv
+
+load_dotenv()
+
 from fastapi import FastAPI
-from app.routes import upload, papers
+from app.routes import upload, papers, search, ask
 
 
 app = FastAPI(
@@ -19,6 +23,16 @@ app.include_router(
     tags=["Research Papers"]
 )
 
+app.include_router(
+    search.router,
+    tags=["Semantic Search"]
+)
+
+app.include_router(
+    ask.router,
+    tags=["AI Research Assistant"]
+)
+
 
 @app.get("/")
 def home():
@@ -26,3 +40,7 @@ def home():
         "message": "Welcome to PaperLens",
         "status": "running"
     }
+
+# PaperLens dashboard routes
+from app.routes import library
+app.include_router(library.router, tags=["Library"])
