@@ -179,3 +179,25 @@ Supporting citation — Page 1 of the uploaded manuscript.
 
 Computer Science and Engineering  
 Symbiosis Institute of Technology, Nagpur
+
+## Retrieval Evaluation
+
+Evaluated four retrieval strategies across 40 manually
+labelled questions from a 17-page research paper.
+
+| Retrieval Method | Hit@1 | Hit@5 | MRR@5 |
+|------------------|-------|-------|-------|
+| TF-IDF | 70.0% | 90.0% | 0.782 |
+| Semantic Search | 70.0% | 96.7% | 0.798 |
+| Hybrid RRF | 66.7% | 100% | 0.797 |
+| Hybrid + Cross-Encoder | 86.7% | 100% | 0.928 |
+
+Results above are from the 30-question development set.
+
+- Improved Hit@1 by 20 percentage points over hybrid retrieval.
+- Corrected six first-ranked retrieval errors.
+- Evaluated generalisation on 10 additional questions.
+- Observed unchanged Hit@1 of 70% on the additional set.
+- Investigated candidate retrieval and reranking failures.
+
+[View detailed evaluation and failure analysis](evaluation/README.md)

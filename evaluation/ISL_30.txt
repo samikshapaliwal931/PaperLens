@@ -1,0 +1,60 @@
+How many test clips were available and how many distinct signs did they cover?
+4,8
+Which sign had no examples in the test split?
+4,8,14,15
+Which tool extracts the hand, pose and facial landmarks for this study?
+1,4,16
+What three problems with landmark extraction are listed in section 3.3?
+4
+Besides regional differences, which variations in signing and recording conditions complicate recognition in the introduction?
+2
+What information can the original video preserve that sparse keypoints may lose?
+2,5
+How can two signs with similar body posture be distinguished using the hands?
+5
+What does T stand for in the hand sequence equation?
+5
+Which two gates control information flow in a GRU?
+6
+What does the circled dot mean in the recurrent update equations?
+6
+What do Q, K and V represent in the attention formula?
+7
+How does the classifier select a sign from the scores for all classes?
+7
+What do the nodes and edges of the skeleton graph represent?
+8
+How do the spatial and temporal operations of ST-GCN differ?
+8
+How many seeds were used for the four-stream model versus the graph baseline?
+8,10
+Which metric gives each represented class equal weight, and how is it calculated?
+9
+What counts as a correct top-5 prediction?
+9,10,15
+How many parameters does the recognition model have?
+9
+How long does one clip take with and without raw video processing?
+9,14
+What is the standard deviation of the reported macro-F1 score?
+1,10,16
+Which two configurations both achieved 93.75 percent top-1 accuracy?
+10
+What accuracy did the attention model achieve when it used all three landmark streams without RGB?
+10
+What was the ensemble's top-1 score, and why should it be reported separately?
+10,12,15
+Which figure compares contributions of individual input representations?
+11
+Why might a video be missing one or more input streams in practice?
+4,12
+What does an ablation experiment test in this framework?
+12
+How was the confusion matrix normalized?
+14
+How do the authors plan to test whether the model works on people it has never seen?
+15
+Did the study recruit new participants or use existing data?
+16
+How can another researcher obtain the implementation from the authors?
+16
